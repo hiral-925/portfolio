@@ -133,6 +133,16 @@ export default function Hero() {
             View My Work
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform animate-bounce-x" />
           </a>
+          <a
+            href="/Hiral%20Thummar%20Resume.pdf"
+            download="Hiral_Thummar_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold border border-white/20 hover:border-emerald-500/60 hover:bg-emerald-500/10 transition-all duration-300 text-white"
+          >
+            <Download className="w-4 h-4 text-emerald-400" />
+            Resume
+          </a>
           <a href="#contact" className="group flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold border border-white/20 hover:border-blue-500/60 hover:bg-white/5 transition-all duration-300 text-white">
             <Mail className="w-4 h-4 text-blue-400" />
             Let's Talk

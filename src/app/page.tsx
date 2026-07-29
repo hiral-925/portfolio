@@ -67,6 +67,15 @@ export default function Home() {
               </a>
             ))}
             <a
+              href="/Hiral%20Thummar%20Resume.pdf"
+              download="Hiral_Thummar_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-4 py-2 text-sm font-medium text-gray-300 hover:text-white transition-all flex items-center gap-1.5"
+            >
+              📄 Resume
+            </a>
+            <a
               href="#contact"
               className="ml-3 btn-shimmer px-6 py-2 rounded-full text-sm font-bold text-white shadow-lg"
             >
@@ -89,7 +98,7 @@ export default function Home() {
         </div>
 
         {/* Mobile menu */}
-        <div className={`md:hidden transition-all duration-300 overflow-hidden ${menuOpen ? 'max-h-64' : 'max-h-0'}`}>
+        <div className={`md:hidden transition-all duration-300 overflow-hidden ${menuOpen ? 'max-h-72' : 'max-h-0'}`}>
           <div className="px-6 py-4 space-y-2 border-t border-white/8 bg-[#040408]/95 backdrop-blur-xl">
             {navLinks.map(link => (
               <a
@@ -101,6 +110,16 @@ export default function Home() {
                 {link.label}
               </a>
             ))}
+            <a
+              href="/Hiral%20Thummar%20Resume.pdf"
+              download="Hiral_Thummar_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setMenuOpen(false)}
+              className="block px-4 py-2.5 rounded-xl text-sm font-medium text-emerald-400 hover:bg-white/8 transition-all"
+            >
+              📄 Download Resume
+            </a>
             <a
               href="#contact"
               onClick={() => setMenuOpen(false)}
