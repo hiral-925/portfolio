@@ -75,8 +75,8 @@ export default function Projects() {
 
   return (
     <section id="projects" className="py-28 px-6 sm:px-12 lg:px-24 relative overflow-hidden bg-white/[0.01]">
-      <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-violet-500/30 to-transparent" />
-      <div className="absolute top-[30%] right-[-5%] w-[40%] h-[40%] rounded-full bg-blue-600/8 blur-[150px] pointer-events-none" />
+      <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-blue-500/20 to-transparent" />
+      <div className="absolute top-[30%] right-[-5%] w-[35%] h-[35%] rounded-full bg-blue-600/5 blur-[160px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto">
 
@@ -86,7 +86,7 @@ export default function Projects() {
           <h2 className="text-4xl md:text-6xl font-extrabold mb-4">
             Featured <span className="text-gradient">Projects</span>
           </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-violet-500 to-blue-500 mx-auto rounded-full mb-4" />
+          <div className="w-16 h-1 bg-gradient-to-r from-blue-500 to-cyan-500 mx-auto rounded-full mb-4 opacity-80" />
           <p className="text-gray-500 max-w-xl mx-auto">A selection of real-world products I&apos;ve built — from food delivery systems to AI-powered dashboards.</p>
         </div>
 

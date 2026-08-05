@@ -31,19 +31,19 @@ body {
 /* Custom Utilities */
 @layer utilities {
   .text-gradient {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-400 via-violet-400 to-emerald-400;
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-400 via-sky-300 to-cyan-400;
   }
   .text-gradient-blue {
     @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-cyan-400;
   }
   .glass-card {
-    @apply bg-white/[0.04] backdrop-blur-xl border border-white/10 rounded-2xl shadow-2xl hover:bg-white/[0.07] transition-all duration-500;
+    @apply bg-white/[0.03] backdrop-blur-xl border border-white/10 rounded-2xl shadow-xl hover:bg-white/[0.06] hover:border-blue-500/30 transition-all duration-300;
   }
   .glow-blue {
-    box-shadow: 0 0 30px rgba(59, 130, 246, 0.25), 0 0 60px rgba(59, 130, 246, 0.1);
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.15);
   }
   .glow-green {
-    box-shadow: 0 0 30px rgba(16, 185, 129, 0.25), 0 0 60px rgba(16, 185, 129, 0.1);
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.15);
   }
   .gradient-border {
     position: relative;
@@ -54,7 +54,7 @@ body {
     inset: 0;
     border-radius: inherit;
     padding: 1px;
-    background: linear-gradient(135deg, rgba(59,130,246,0.5), rgba(139,92,246,0.5), rgba(16,185,129,0.5));
+    background: linear-gradient(135deg, rgba(59,130,246,0.3), rgba(56,189,248,0.15));
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;
@@ -86,11 +86,11 @@ body {
 }
 @keyframes float {
   0%, 100% { transform: translateY(0px); }
-  50%       { transform: translateY(-14px); }
+  50%       { transform: translateY(-10px); }
 }
 @keyframes pulse-glow {
-  0%, 100% { box-shadow: 0 0 20px rgba(59,130,246,0.3); }
-  50%       { box-shadow: 0 0 40px rgba(59,130,246,0.7), 0 0 80px rgba(59,130,246,0.3); }
+  0%, 100% { box-shadow: 0 0 10px rgba(59,130,246,0.2); }
+  50%       { box-shadow: 0 0 20px rgba(59,130,246,0.4); }
 }
 @keyframes orbit {
   from { transform: rotate(0deg) translateX(70px) rotate(0deg); }
@@ -142,9 +142,9 @@ body {
 .animate-fade-in-right { animation: fadeInRight 0.8s cubic-bezier(.22,1,.36,1) forwards; }
 .animate-slide-up   { animation: slideUp 0.9s cubic-bezier(.22,1,.36,1) forwards; }
 .animate-scale-in   { animation: scaleIn 0.7s cubic-bezier(.22,1,.36,1) forwards; }
-.animate-float      { animation: float 4s ease-in-out infinite; }
-.animate-pulse-glow { animation: pulse-glow 2.5s ease-in-out infinite; }
-.animate-gradient   { animation: gradientShift 5s ease infinite; background-size: 200% 200%; }
+.animate-float      { animation: float 6s ease-in-out infinite; }
+.animate-pulse-glow { animation: pulse-glow 3s ease-in-out infinite; }
+.animate-gradient   { animation: gradientShift 8s ease infinite; background-size: 200% 200%; }
 .animate-shimmer    { animation: shimmer 2.5s linear infinite; }
 .animate-bounce-x   { animation: bounceX 1.2s ease-in-out infinite; }
 .animate-spin-slow  { animation: spin-slow 12s linear infinite; }
@@ -167,12 +167,10 @@ body {
 
 /* Animated gradient text */
 .animate-gradient-text {
-  background: linear-gradient(270deg, #60a5fa, #a78bfa, #34d399, #60a5fa);
-  background-size: 300% 300%;
+  background: linear-gradient(135deg, #60a5fa, #38bdf8, #818cf8);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  animation: gradientShift 5s ease infinite;
 }
 
 /* Cursor blink */
@@ -185,14 +183,12 @@ body {
 
 /* Shimmer button */
 .btn-shimmer {
-  background: linear-gradient(270deg, #1d4ed8, #7c3aed, #0f766e, #1d4ed8);
-  background-size: 300% 300%;
-  animation: gradientShift 4s ease infinite;
-  transition: transform 0.2s, box-shadow 0.2s;
+  background: linear-gradient(135deg, #2563eb, #0284c7);
+  transition: all 0.3s ease;
 }
 .btn-shimmer:hover {
-  transform: translateY(-2px) scale(1.03);
-  box-shadow: 0 8px 30px rgba(99,102,241,0.4);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(37, 99, 235, 0.3);
 }
 
 /* Skill card hover glow */

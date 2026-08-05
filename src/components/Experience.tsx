@@ -28,8 +28,8 @@ const experiences = [
 export default function Experience() {
   return (
     <section id="experience" className="py-28 px-6 sm:px-12 lg:px-24 relative overflow-hidden">
-      <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-blue-500/30 to-transparent" />
-      <div className="absolute bottom-[10%] left-[-5%] w-[30%] h-[30%] rounded-full bg-blue-600/8 blur-[120px] pointer-events-none" />
+      <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-blue-500/20 to-transparent" />
+      <div className="absolute bottom-[10%] left-[-5%] w-[30%] h-[30%] rounded-full bg-blue-600/5 blur-[150px] pointer-events-none" />
 
       <div className="max-w-5xl mx-auto">
 
@@ -37,10 +37,10 @@ export default function Experience() {
         <div className="text-center mb-16 opacity-0 animate-fade-in animate-delay-100">
           <p className="section-label mb-3">Career</p>
           <h2 className="text-4xl md:text-6xl font-extrabold mb-4 flex items-center justify-center gap-4">
-            <Briefcase className="w-10 h-10 text-blue-500 animate-float" style={{ animationDuration: '4s' }} />
+            <Briefcase className="w-10 h-10 text-blue-500" />
             <span className="text-gradient">Experience</span>
           </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-blue-500 to-violet-500 mx-auto rounded-full" />
+          <div className="w-16 h-1 bg-gradient-to-r from-blue-500 to-cyan-500 mx-auto rounded-full opacity-80" />
         </div>
 
         {/* Timeline */}
@@ -53,8 +53,7 @@ export default function Experience() {
 
               {/* Timeline dot */}
               <div className="absolute left-6 md:left-1/2 -translate-x-1/2 top-8 z-10">
-                <div className="w-5 h-5 rounded-full bg-blue-500 border-4 border-[#040408] animate-pulse-glow" />
-                <div className="absolute inset-0 rounded-full bg-blue-500/30 animate-ping" style={{ animationDuration: '2s' }} />
+                <div className="w-4 h-4 rounded-full bg-blue-500 border-4 border-[#040408]" />
               </div>
 
               {/* Card — full width on mobile, left-offset on desktop */}

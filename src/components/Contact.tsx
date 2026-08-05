@@ -68,9 +68,8 @@ export default function Contact() {
 
   return (
     <section id="contact" className="py-28 px-6 sm:px-12 lg:px-24 relative overflow-hidden">
-      <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-emerald-500/30 to-transparent" />
-      <div className="absolute top-[10%] right-[-5%] w-[35%] h-[35%] rounded-full bg-emerald-600/8 blur-[130px] pointer-events-none" />
-      <div className="absolute bottom-[10%] left-[-5%] w-[30%] h-[30%] rounded-full bg-blue-600/8 blur-[120px] pointer-events-none" />
+      <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-blue-500/20 to-transparent" />
+      <div className="absolute top-[10%] right-[-5%] w-[30%] h-[30%] rounded-full bg-blue-600/5 blur-[150px] pointer-events-none" />
 
       <div className="max-w-6xl mx-auto">
 
@@ -80,7 +79,7 @@ export default function Contact() {
           <h2 className="text-4xl md:text-6xl font-extrabold mb-4">
             Let&apos;s <span className="text-gradient">Work Together</span>
           </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-emerald-500 to-blue-500 mx-auto rounded-full mb-6" />
+          <div className="w-16 h-1 bg-gradient-to-r from-blue-500 to-cyan-500 mx-auto rounded-full mb-6 opacity-80" />
           <p className="text-gray-400 text-lg max-w-xl mx-auto leading-relaxed">
             I&apos;m currently open to freelance projects, full-time roles, and exciting collaborations. Got an idea? Let&apos;s build it! 🚀
           </p>
