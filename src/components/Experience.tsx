@@ -1,5 +1,5 @@
-'use client';
-import { Briefcase, CheckCircle2 } from "lucide-react";
+"use client";
+import { Briefcase, CheckCircle2, MapPin, Calendar } from "lucide-react";
 
 const experiences = [
   {
@@ -8,7 +8,6 @@ const experiences = [
     duration: "Aug 2024 – Present",
     type: "Full-Time",
     location: "India (Remote)",
-    color: "#3b82f6",
     responsibilities: [
       "Designed and developed scalable backend services using Node.js & Express.js, handling 10,000+ requests/day.",
       "Implemented secure authentication flows including JWT, role-based access control (RBAC), and two-factor authentication (2FA).",
@@ -21,102 +20,134 @@ const experiences = [
       "Implemented Redis caching strategies that reduced average API response time by ~40%.",
       "Delivered features for 4+ client-facing products including food delivery, music streaming, and analytics platforms.",
     ],
-    tech: ["Node.js", "Express.js", "React.js", "Next.js", "NestJS", "MongoDB", "MySQL", "PostgreSQL", "Redis", "Firebase", "Razorpay", "TypeScript"],
+    tech: [
+      "Node.js",
+      "Express.js",
+      "React.js",
+      "Next.js",
+      "NestJS",
+      "MongoDB",
+      "MySQL",
+      "PostgreSQL",
+      "Redis",
+      "Firebase",
+      "Razorpay",
+      "TypeScript",
+    ],
   },
 ];
 
 export default function Experience() {
   return (
-    <section id="experience" className="py-28 px-6 sm:px-12 lg:px-24 relative overflow-hidden">
-      <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-blue-500/20 to-transparent" />
-      <div className="absolute bottom-[10%] left-[-5%] w-[30%] h-[30%] rounded-full bg-blue-600/5 blur-[150px] pointer-events-none" />
-
+    <section
+      id="experience"
+      className="py-24 px-6 sm:px-12 lg:px-20 bg-white relative"
+    >
       <div className="max-w-5xl mx-auto">
-
         {/* Header */}
         <div className="text-center mb-16 opacity-0 animate-fade-in animate-delay-100">
           <p className="section-label mb-3">Career</p>
-          <h2 className="text-4xl md:text-6xl font-extrabold mb-4 flex items-center justify-center gap-4">
-            <Briefcase className="w-10 h-10 text-blue-500" />
-            <span className="text-gradient">Experience</span>
+          <h2 className="text-4xl md:text-5xl font-extrabold text-[#1f1610] tracking-tight mb-4 flex items-center justify-center gap-3">
+            <span className="w-11 h-11 rounded-xl bg-[#f4ece4] border border-[#e2d4c5] inline-flex items-center justify-center text-[#5c3d2e]">
+              <Briefcase className="w-5 h-5" />
+            </span>
+            <span>
+              Work <span className="text-[#7c4d31]">Experience</span>
+            </span>
           </h2>
-          <div className="w-16 h-1 bg-gradient-to-r from-blue-500 to-cyan-500 mx-auto rounded-full opacity-80" />
+          <div className="w-14 h-1 bg-[#7c4d31] mx-auto rounded-full" />
         </div>
 
-        {/* Timeline */}
-        <div className="relative">
-          {/* Vertical line */}
-          <div className="absolute left-6 md:left-1/2 top-0 bottom-0 w-0.5 timeline-line -translate-x-1/2" />
-
+        {/* Structured Timeline */}
+        <div className="relative pl-6 sm:pl-10 border-l-2 border-[#e4d6c7] space-y-10">
           {experiences.map((exp, index) => (
-            <div key={index} className="relative flex gap-8 md:gap-0 mb-12 opacity-0 animate-fade-in animate-delay-200">
+            <div
+              key={index}
+              className="relative opacity-0 animate-fade-in animate-delay-200"
+            >
+              {/* Timeline marker */}
+              <span className="absolute -left-[33px] sm:-left-[49px] top-8 w-4 h-4 rounded-full bg-[#7c4d31] ring-4 ring-white border-2 border-[#f4ece4]" />
 
-              {/* Timeline dot */}
-              <div className="absolute left-6 md:left-1/2 -translate-x-1/2 top-8 z-10">
-                <div className="w-4 h-4 rounded-full bg-blue-500 border-4 border-[#040408]" />
-              </div>
-
-              {/* Card — full width on mobile, left-offset on desktop */}
-              <div className="ml-14 md:ml-0 md:w-[calc(50%-2rem)] md:ml-auto glass-card gradient-border p-8 hover:-translate-y-2 transition-transform duration-300">
-
-                {/* Top row */}
-                <div className="flex flex-wrap items-start justify-between gap-3 mb-5">
-                  <div>
-                    <h3 className="text-2xl font-extrabold text-white">{exp.role}</h3>
-                    <div className="text-blue-400 font-semibold text-lg mt-1">{exp.company}</div>
-                  </div>
-                  <div className="flex flex-col items-end gap-2">
-                    <span className="px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/15 border border-emerald-500/30 text-emerald-400">
-                      {exp.type}
-                    </span>
-                    <span className="px-3 py-1 rounded-full text-xs font-semibold bg-white/5 border border-white/10 text-gray-400">
-                      {exp.duration}
-                    </span>
-                  </div>
-                </div>
-
-                <div className="flex items-center gap-2 text-gray-500 text-sm mb-6">
-                  <span>📍</span> {exp.location}
-                </div>
-
-                {/* Responsibilities */}
-                <div className="space-y-3 mb-6">
-                  {exp.responsibilities.map((r, i) => (
-                    <div key={i} className="flex items-start gap-3 group">
-                      <CheckCircle2 className="w-4 h-4 text-blue-500 mt-0.5 shrink-0 group-hover:text-emerald-400 transition-colors" />
-                      <p className="text-gray-400 text-sm leading-relaxed">{r}</p>
-                    </div>
-                  ))}
-                </div>
-
-                {/* Tech stack chips */}
-                <div className="border-t border-white/10 pt-5">
-                  <p className="text-xs text-gray-600 uppercase tracking-widest font-semibold mb-3">Tech Stack</p>
-                  <div className="flex flex-wrap gap-2">
-                    {exp.tech.map(t => (
-                      <span key={t} className="code-chip px-2.5 py-1 rounded-md bg-blue-500/10 border border-blue-500/20 text-blue-300 text-xs font-medium">
-                        {t}
+              <div className="editorial-card overflow-hidden">
+                <div className="grid grid-cols-1 lg:grid-cols-12">
+                  {/* Left Summary Column */}
+                  <div className="lg:col-span-4 bg-[#faf7f3] border-b lg:border-b-0 lg:border-r border-[#eae1d7] p-6 sm:p-8 flex flex-col justify-between gap-6">
+                    <div>
+                      <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-[#ebf5ee] border border-[#c6e1ce] text-[#225c39] mb-4">
+                        {exp.type}
                       </span>
-                    ))}
+
+                      <h3 className="text-2xl font-extrabold text-[#1f1610] leading-snug">
+                        {exp.role}
+                      </h3>
+                      <div className="text-[#7c4d31] font-bold text-base mt-1">
+                        {exp.company}
+                      </div>
+
+                      <div className="mt-5 space-y-2.5 text-sm text-[#5c4d43]">
+                        <div className="flex items-center gap-2">
+                          <Calendar className="w-4 h-4 text-[#8c5a3c] shrink-0" />
+                          <span>{exp.duration}</span>
+                        </div>
+                        <div className="flex items-center gap-2">
+                          <MapPin className="w-4 h-4 text-[#8c5a3c] shrink-0" />
+                          <span>{exp.location}</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Tech stack */}
+                    <div className="pt-5 border-t border-[#e6dad0]">
+                      <p className="text-[11px] text-[#7a695e] uppercase tracking-widest font-bold mb-3">
+                        Tech Stack
+                      </p>
+                      <div className="flex flex-wrap gap-1.5">
+                        {exp.tech.map((t) => (
+                          <span
+                            key={t}
+                            className="code-chip px-2.5 py-1 rounded-md bg-white border border-[#e2d6c8] text-[#4e3e34] font-medium"
+                          >
+                            {t}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Right Responsibilities Column */}
+                  <div className="lg:col-span-8 p-6 sm:p-8">
+                    <h4 className="text-xs uppercase tracking-widest font-bold text-[#8c5a3c] mb-5">
+                      Key Responsibilities &amp; Impact
+                    </h4>
+                    <div className="space-y-3.5">
+                      {exp.responsibilities.map((r, i) => (
+                        <div key={i} className="flex items-start gap-3">
+                          <CheckCircle2 className="w-4 h-4 text-[#7c4d31] mt-1 shrink-0" />
+                          <p className="text-[#4e3e34] text-sm sm:text-[15px] leading-relaxed">
+                            {r}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
           ))}
 
-          {/* "Future" node */}
-          <div className="relative flex justify-start md:justify-center opacity-0 animate-fade-in animate-delay-600">
-            <div className="absolute left-6 md:left-1/2 -translate-x-1/2 top-3 z-10">
-              <div className="w-5 h-5 rounded-full bg-gradient-to-br from-violet-500 to-emerald-500 border-4 border-[#040408]" />
-            </div>
-            <div className="ml-14 md:ml-0 px-6 py-3 rounded-xl bg-white/3 border border-dashed border-white/20 text-gray-500 text-sm italic">
-              🌟 Open to exciting new opportunities — let&apos;s build something amazing!
+          {/* Future Milestone */}
+          <div className="relative opacity-0 animate-fade-in animate-delay-400">
+            <span className="absolute -left-[33px] sm:-left-[49px] top-4 w-4 h-4 rounded-full bg-[#e4d6c7] ring-4 ring-white" />
+            <div className="warm-surface px-6 py-4 inline-flex items-center gap-3 text-sm text-[#5c4d43]">
+              <span className="w-2 h-2 rounded-full bg-[#2f7a4d] shrink-0" />
+              <span>
+                Open to impactful engineering roles and collaborations — let&apos;s
+                build something enduring.
+              </span>
             </div>
           </div>
         </div>
       </div>
-
-      <div className="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
     </section>
   );
 }

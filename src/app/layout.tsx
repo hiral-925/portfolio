@@ -13,11 +13,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Hiral Thummar | Portfolio",
-  description: "Personal portfolio of Hiral Thummar, a passionate Software Engineer.",
+  title: "Hiral Thummar | MERN Stack & Backend Engineer",
+  description:
+    "Portfolio of Hiral Thummar — MERN Stack Developer specializing in Node.js, NestJS, scalable REST APIs, and modern web applications.",
   icons: {
-    icon: "/images/logo/ht.png"
-  }
+    icon: "/images/logo/ht.png",
+  },
 };
 
 export default function RootLayout({
@@ -31,7 +32,9 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased scroll-smooth`}
       suppressHydrationWarning
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col bg-white text-[#1f1610] selection:bg-[#7c4d31]/15 selection:text-[#2d1d14]">
+        {children}
+      </body>
     </html>
   );
 }
